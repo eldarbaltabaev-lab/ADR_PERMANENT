@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Turan Camp — Enclosement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap&subset=cyrillic" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>window.CAMP_ID = 'permanent';</script>
+<script src="https://eldarbaltabaev-lab.github.io/ADR_TURAN/camp.js?v=8"></script>
+<link rel="stylesheet" href="https://eldarbaltabaev-lab.github.io/ADR_TURAN/styles.css?v=8">
+<link rel="icon" type="image/png" href="https://eldarbaltabaev-lab.github.io/ADR_TURAN/favicon.png">
+</head><body data-page="enc" class="solo">
+<script src="https://eldarbaltabaev-lab.github.io/ADR_TURAN/ui.js?v=8"></script>
+
+<header class="top">
+  <div class="logo"><div class="mk" id="camp-mk">T</div><div class="tx" id="camp-tx">TURAN <span>CAMP</span></div></div>
+  <div class="ttl"><h1>Enclosement</h1><p>Прибытия и отправления за день</p></div>
+  <div class="srch"><svg class="i sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+    <input id="q" placeholder="Поиск: ФИО, таб. №, комната…" oninput="S.q=this.value;render()"></div>
+  <a class="b" href="index.html" target="turan-main" title="Открыть «Проживание»">Проживание</a>
+</header>
+<main id="main"></main>
+<div id="toast"></div>
+<script src="https://eldarbaltabaev-lab.github.io/ADR_TURAN/enclosement.js?v=8"></script>
+<script src="https://eldarbaltabaev-lab.github.io/ADR_TURAN/travel.js?v=8"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://eldarbaltabaev-lab.github.io/ADR_TURAN/sync.js?v=8"></script>
+</body></html>
